@@ -14,11 +14,7 @@ from fpdf import FPDF       # <--- MUST HAVE THIS
 from datetime import datetime
 import os
 
-
 import pandas as pd
-
-from utils import generate_pdf_report
-#==================================================================
 
 
 #==================================================================
